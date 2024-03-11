@@ -41,7 +41,7 @@ sudo apt-get install git
 The packages BLAS and LAPACK are used for matrix operations.
 
 ### Compilation from source
-Download latest [BLAS](https://www.netlib.org/blas/) and [LAPACK](https://www.netlib.org/lapack/)
+Download latest [BLAS](https://www.netlib.org/blas/) and [LAPACK](https://www.netlib.org/lapack/).
 Unpack each, then install BLAS:
 ``` shell
 make -j8
@@ -62,7 +62,7 @@ sudo apt-get install libblas-dev liblapack-dev
 As a parallel program, WABBIT it is based on MPI. We recommend OpenMPI.
 
 ### Compilation from source
-You can get the latest version of OpenMPI [here](https://www-lb.open-mpi.org/software/ompi/current/)
+You can get the latest version of OpenMPI [here](https://www-lb.open-mpi.org/software/ompi/current/).
 Unpack first and move to desired location, then build OpenMPI:
 ``` shell
 sudo ./configure --enable-mpi-fortran --prefix=$PWD/install
