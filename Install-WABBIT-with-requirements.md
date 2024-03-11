@@ -65,10 +65,9 @@ As a parallel program, WABBIT it is based on MPI. We recommend OpenMPI.
 You can get the latest version of OpenMPI [here](https://www-lb.open-mpi.org/software/ompi/current/).
 Unpack first and move to desired location, then build OpenMPI:
 ``` shell
-sudo ./configure --enable-mpi-fortran --prefix=$PWD/install
-
-sudo make -j8
-sudo make -j8 install
+./configure --enable-mpi-fortran --prefix=$PWD/install
+make -j8
+make -j8 install
 ```
 This builds OpenMPI at the current location.
 
