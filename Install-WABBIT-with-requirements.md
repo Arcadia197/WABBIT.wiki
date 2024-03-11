@@ -5,6 +5,7 @@ Several packages are required in order to successfully compile and run WABBIT:
 3. MPI (OpenMPI)
 4. HDF5
 5. WABBIT Python Tools
+6. Python packages numpy, h5py
 
 Some packages are optional to assist in the compilation process:
 
@@ -109,6 +110,12 @@ Make sure to download the python tools needed for WABBIT testing:
 git clone https://github.com/adaptive-cfd/python-tools.git
 ```
 Unpack and place them in a folder of your choice
+
+## Python packages used by WABBIT
+All python packages required by WABBIT have to be installed, via pip:
+```
+pip3 install numpy h5py
+```
 
 ## WABBIT
 Clone the repository:
