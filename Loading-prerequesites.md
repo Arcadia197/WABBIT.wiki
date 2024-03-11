@@ -21,9 +21,10 @@ LD_RUN_PATH=${LD_LIBRARY_PATH}
 export WABBIT_PT_ROOT=[insert]
 export PATH=${PATH}:${WABBIT_PT_ROOT}
 ```
+These can be stored in a file in the wabbit folder and loaded with `source` or loaded automatically when added to `$HOME/.bashrc`.
 
 ## Loading prerequisites using modules
-Environment Modules is a package to quickly load and unload libraries. Following a short description to set up modules and the necessary modulefiles in order to setup a working implementation for WABBIT.
+Environment Modules is a package to quickly load and unload packages or libraries. Following a short description to set up modules and the necessary modulefiles in order to setup a working implementation for WABBIT.
 
 ### Compile modules from source
 Modules depends on TCL which we will need to build first.
