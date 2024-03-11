@@ -1,4 +1,4 @@
-In order to build successfully, the compiler needs access to all available package locations at any time. Here is a list ensuring all environment variables are set and loaded. Make sure to adapt every `[insert]` by the appropriate location.
+In order to build successfully, the compiler needs access to all available package locations at any time. Here is a list ensuring all environment variables are set and loaded.
 
 ``` shell
 # BLAS AND LAPACK
@@ -53,4 +53,57 @@ source ${Modules_INSTALL}/init/bash
 
 Now, modulefiles can be inserted into the folder in the modules installation. It should be visible when running `module avail` with the example modules listed. These can be removed and others inserted.
 
-*Examples for all modules following soon*
+## Different modulefiles
+Following modulefiles for the different prerequesites, save them in file called `[package]` or `[package]/[version]` in the modulefiles folder and load them with `ml package`. Make sure to adapt `[insert]` in the file by the corresponding path. Different versions can be added easily, add `conflict [package]` in each of the versions modulefile in order to constrict the loading.
+### Modulefile for OpenMPI
+``` tcl
+#%Module1.0
+## Specify the location where openmpi is installed
+set OPENMPI_ROOT [Insert]
+
+## append variables
+prepend-path PATH $OPENMPI_ROOT/bin
+prepend-path LD_LIBRARY_PATH $OPENMPI_ROOT/lib
+prepend-path LD_LIBRARY_PATH $OPENMPI_ROOT/lib64
+```
+### Modulefile for HDF5
+``` tcl
+#%Module1.0
+## Specify the location where HDF5 is installed
+setenv HDF_ROOT [Insert]
+setenv HDF_SOURCE $env(HDF_ROOT)/..
+
+## Set the LD_LIBRARY_PATH environment variable
+prepend-path LD_LIBRARY_PATH $env(HDF_ROOT)/lib
+prepend-path LD_LIBRARY_PATH $env(HDF_ROOT)/lib64
+
+## Set the LD_RUN_PATH environment variable
+setenv LD_RUN_PATH $env(LD_LIBRARY_PATH)
+```
+### Modulefile for BLAS
+``` tcl
+#%Module1.0
+## Specify the location where blas is installed
+set BLAS_ROOT [Insert]
+
+## append variables
+prepend-path LD_LIBRARY_PATH $BLAS_ROOT
+```
+### Modulefile for LAPACK
+``` tcl
+#%Module1.0
+## Specify the location where lapack is installed
+set LAPACK_ROOT [insert]
+
+## append variables
+prepend-path LD_LIBRARY_PATH $LAPACK_ROOT
+```
+### Modulefile for WABBIT Python Tools
+``` tcl
+#%Module1.0
+## Specify the location where the python tools are located
+set PYTHON_TOOLS_PATH [insert]
+
+## append variables
+prepend-path PATH $PYTHON_TOOLS_PATH
+```
