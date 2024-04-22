@@ -19,7 +19,7 @@ LD_RUN_PATH=${LD_LIBRARY_PATH}
 
 # WABBIT Python Tools
 export WABBIT_PT_ROOT=[insert]
-export PATH=${PATH}:${WABBIT_PT_ROOT}
+export PATH=${PATH}:${WABBIT_PT_ROOT}/bin
 ```
 These can be stored in a file in the wabbit folder and loaded with `source` or loaded automatically when added to `$HOME/.bashrc`.
 
@@ -106,5 +106,5 @@ prepend-path LD_LIBRARY_PATH $LAPACK_ROOT
 set PYTHON_TOOLS_PATH [insert]
 
 ## append variables
-prepend-path PATH $PYTHON_TOOLS_PATH
+prepend-path PATH $PYTHON_TOOLS_PATH/bin
 ```
