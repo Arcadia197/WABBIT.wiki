@@ -116,6 +116,7 @@ All python packages required by WABBIT have to be installed, via pip:
 ```
 pip3 install numpy h5py
 ```
+For usage with paraview, the latest version of vtk needs to be installed.
 
 ## WABBIT
 Clone the repository:
